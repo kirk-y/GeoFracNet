@@ -122,6 +122,5 @@ different hardware or software stack.
 
 ## License
 
-No open-source license has been selected yet. See `LICENSE_PENDING.md`. A license
-must be chosen before public release; otherwise third parties do not receive legal
-permission to reuse the code.
+The code, bundled checkpoints, and bundled synthetic verification data are released
+under the MIT License. See `LICENSE`.

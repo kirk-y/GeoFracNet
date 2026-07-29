@@ -44,4 +44,4 @@ not field observations.
 - expected metrics are regression-test targets for the included checkpoints only;
 - the subset does not represent the full parameter distribution or difficult-domain
   rejection bias;
-- data licensing must be selected before public release.
+- the bundled synthetic verification data are released under the repository's MIT License.

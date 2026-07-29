@@ -29,4 +29,4 @@ verification release. Canonical paths and experiment identifiers are listed in
 The parent repository ignores `*.pt` and `*.npz`. A public release must distribute
 the assets through Git LFS, a versioned release archive, or a research data
 repository, and must retain `SHA256SUMS` beside them. The code and data license is
-still pending; see `LICENSE_PENDING.md`.
+the MIT License; see `LICENSE`.
