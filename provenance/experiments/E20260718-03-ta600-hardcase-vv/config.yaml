@@ -1,0 +1,16 @@
+experiment_id: E20260718-03-ta600-hardcase-vv
+status: accepted-as-sensitivity-with-residual-caveat
+case:
+  Nclu: 5
+  Dclu_m: 30
+  Q_m3_s: 1.0
+  fk: 3.0e-8
+  Ta_s: 600
+  init_time_s: 50
+spatial_dd_m: [8, 5, 4]
+temporal_dt_s: [10, 5, 2.5]
+residual_fields: [time_step, outer_iter, iteration_count, coupling_residual, coupling_tolerance, converged]
+gate:
+  width_delta_pct_max: 5
+  area_volume_delta_pct_max: 10
+  require_refinement_trend: true

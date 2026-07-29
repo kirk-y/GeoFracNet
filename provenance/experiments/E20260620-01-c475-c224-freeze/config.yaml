@@ -1,0 +1,47 @@
+experiment_id: E20260620-01-c475-c224-freeze
+title: C475 224-crop three-stage data freeze
+status: running
+server_repo: /root/workspace/hfse2e-model
+run_dir: runs/E20260620-01-c475-c224-freeze
+python: /data/workspace/.venv/bin/python
+production_root: datasets/ds_ddmfvm_repaired_ta600_physics_v2/production_initial
+expected_raw_export:
+  attempted_rows: 500
+  accepted_cases: 475
+  accepted_by_nclu:
+    n1: 98
+    n2: 99
+    n3: 97
+    n4: 96
+    n5: 85
+  accepted_by_stratum:
+    core: 336
+    strong_interaction: 69
+    physical_boundary: 45
+    near_stagnation: 25
+freeze_recipe:
+  crop_size: 224
+  step_stride: 4
+  seed: 40
+  p1_oof:
+    script: v4/scripts/build_oof_terminal_macro_predictions.py
+    folds: 5
+  p2_online:
+    script: v4/scripts/train_global_field_model.py
+    architecture: fno
+    model: film
+    base_channels: 24
+    epochs: 30
+    batch_size: 4
+  p3_datasets:
+    gt_geometry: width_gtgeo_c224
+    predicted_geometry: width_predgeo_online_oof_p2_seed40_c224
+    predicted_geometry_fvm_ddm: width_predgeo_online_oof_p2_seed40_c224_fvm_ddm_r16
+  physics_augmented_route:
+    fvm: true
+    ddm_rows_per_case: 16
+acceptance_checks:
+  - field_gtmacro_c224/dataset.npz exists
+  - freeze_manifest.json records sample count and metrics
+  - downstream P1/P2/P3 summaries are available
+  - sample count reflects final accepted export as closely as loader gates allow

@@ -1,0 +1,118 @@
+{
+  "schema_version": 1,
+  "created_utc": "2026-07-29",
+  "purpose": "smoke_train",
+  "source_dataset": "runs/E20260617-04-physics-long-and-process-gradual/process_prod393_stride4_c160/dataset.npz",
+  "source_experiment": "E20260617-04-physics-long-and-process-gradual",
+  "selection": "deterministic two-case-per-cluster smoke subset; internal split_seed=7",
+  "case_ids": [
+    "C0003_n1_core",
+    "C0005_n1_core",
+    "C0201_n2_core",
+    "C0205_n2_core",
+    "C0400_n3_core",
+    "C0402_n3_core",
+    "C0601_n4_core",
+    "C0603_n4_core",
+    "C0806_n5_core",
+    "C0851_n5_core"
+  ],
+  "cluster_counts": [
+    1,
+    1,
+    2,
+    2,
+    3,
+    3,
+    4,
+    4,
+    5,
+    5
+  ],
+  "num_snapshots": 80,
+  "times_s": [
+    55.0,
+    135.0,
+    215.0,
+    295.0,
+    375.0,
+    455.0,
+    535.0,
+    595.0
+  ],
+  "arrays": {
+    "x_field": {
+      "shape": [
+        80,
+        22,
+        160,
+        160
+      ],
+      "dtype": "float32"
+    },
+    "x_vec": {
+      "shape": [
+        80,
+        18
+      ],
+      "dtype": "float32"
+    },
+    "y_mask": {
+      "shape": [
+        80,
+        5,
+        160,
+        160
+      ],
+      "dtype": "float32"
+    },
+    "y_sdf": {
+      "shape": [
+        80,
+        5,
+        160,
+        160
+      ],
+      "dtype": "float32"
+    },
+    "y_width": {
+      "shape": [
+        80,
+        5,
+        160,
+        160
+      ],
+      "dtype": "float32"
+    },
+    "case_id": {
+      "shape": [
+        80
+      ],
+      "dtype": "<U27"
+    },
+    "sim_id": {
+      "shape": [
+        80
+      ],
+      "dtype": "<U77"
+    },
+    "time": {
+      "shape": [
+        80
+      ],
+      "dtype": "float32"
+    },
+    "step_id": {
+      "shape": [
+        80
+      ],
+      "dtype": "int32"
+    },
+    "vector_names": {
+      "shape": [
+        18
+      ],
+      "dtype": "<U15"
+    }
+  }
+}

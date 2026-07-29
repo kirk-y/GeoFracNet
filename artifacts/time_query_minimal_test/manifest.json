@@ -1,0 +1,108 @@
+{
+  "schema_version": 1,
+  "created_utc": "2026-07-29",
+  "purpose": "time_query_minimal_test",
+  "source_dataset": "runs/E20260617-04-physics-long-and-process-gradual/process_prod393_stride4_c160/dataset.npz",
+  "source_experiment": "E20260617-04-physics-long-and-process-gradual",
+  "selection": "all cases belong to the formal split_seed=42 test set",
+  "case_ids": [
+    "C0007_n1_core",
+    "C0241_n2_core",
+    "C0401_n3_core",
+    "C0605_n4_core",
+    "C0142_n1_strong_interaction"
+  ],
+  "cluster_counts": [
+    1,
+    2,
+    3,
+    4,
+    1
+  ],
+  "num_snapshots": 40,
+  "times_s": [
+    55.0,
+    135.0,
+    215.0,
+    295.0,
+    375.0,
+    455.0,
+    535.0,
+    595.0
+  ],
+  "arrays": {
+    "x_field": {
+      "shape": [
+        40,
+        22,
+        160,
+        160
+      ],
+      "dtype": "float32"
+    },
+    "x_vec": {
+      "shape": [
+        40,
+        18
+      ],
+      "dtype": "float32"
+    },
+    "y_mask": {
+      "shape": [
+        40,
+        5,
+        160,
+        160
+      ],
+      "dtype": "float32"
+    },
+    "y_sdf": {
+      "shape": [
+        40,
+        5,
+        160,
+        160
+      ],
+      "dtype": "float32"
+    },
+    "y_width": {
+      "shape": [
+        40,
+        5,
+        160,
+        160
+      ],
+      "dtype": "float32"
+    },
+    "case_id": {
+      "shape": [
+        40
+      ],
+      "dtype": "<U27"
+    },
+    "sim_id": {
+      "shape": [
+        40
+      ],
+      "dtype": "<U77"
+    },
+    "time": {
+      "shape": [
+        40
+      ],
+      "dtype": "float32"
+    },
+    "step_id": {
+      "shape": [
+        40
+      ],
+      "dtype": "int32"
+    },
+    "vector_names": {
+      "shape": [
+        18
+      ],
+      "dtype": "<U15"
+    }
+  }
+}

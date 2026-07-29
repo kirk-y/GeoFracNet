@@ -1,0 +1,39 @@
+experiment_id: E20260714-04-full-pipeline-independent-seeds
+status: running
+dataset:
+  field: runs/E20260624-04-p2p3-nop1-stable-time/field_nop1_c224
+  width_gt_geometry: runs/E20260624-04-p2p3-nop1-stable-time/width_gtgeo_nop1_c224
+  cases: 475
+split:
+  seed: 40
+  train: 333
+  validation: 71
+  test: 71
+seeds: [40, 41, 42]
+p2:
+  architecture: fno
+  conditioning: film
+  base_channels: 24
+  epochs: 120
+  batch_size: 4
+  learning_rate: 0.001
+  weight_decay: 0.0001
+  random_initialization: true
+p3:
+  architecture: fno
+  conditioning: film
+  base_channels: 24
+  epochs: 200
+  batch_size: 8
+  source_weights: [0.4, 0.6]
+  hard_support: true
+  lambda_profile: 0.1
+  lambda_geom_bins: 0.1
+  random_initialization: true
+  warm_start: null
+controls:
+  direct_width_from_scratch: true
+  pred_only_from_scratch: true
+commands:
+  - bash runs/E20260714-04-full-pipeline-independent-seeds/run.sh
+  - bash runs/E20260714-04-full-pipeline-independent-seeds/run_width_controls.sh

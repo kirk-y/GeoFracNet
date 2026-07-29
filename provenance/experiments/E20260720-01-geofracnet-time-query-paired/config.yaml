@@ -1,0 +1,45 @@
+experiment_id: E20260720-01-geofracnet-time-query-paired
+status: running
+dataset:
+  id: process_prod393_stride4_c160
+  path: runs/E20260617-04-physics-long-and-process-gradual/process_prod393_stride4_c160
+  split_seed: 42
+  case_split: 0.70/0.15/0.15
+model:
+  name: GeoFracNet-TQ
+  geometry: FracGeometryNet
+  width: FracWidthNet
+  backbone: fno
+  geometry_channels: 24
+  width_channels: 24
+  width_scale_m: 0.05
+  time_scale_s: 1800
+  remove_terminal_duration_feature: true
+  predicted_true_geometry_ratio: 0.4/0.6
+  hard_support_threshold: 0.5
+training:
+  geometry_epochs_max: 160
+  width_epochs_max: 160
+  early_stopping_patience: 25
+  batch_size: 8
+  width_loss:
+    active: 1.0
+    log: 0.5
+    outside: 0.1
+    smooth: 0.02
+    profile: 0.1
+    geometry_bins: 0.1
+  seeds: [40, 41, 42, 43, 44]
+  single_seed_convergence_gate:
+    geometry_epochs_max: 160
+    width_epochs_max: 160
+    early_stopping_patience: 25
+  formal_matched_budget:
+    geometry_optimizer_updates: 6000
+    width_optimizer_updates: 6000
+    early_stopping: disabled
+status_notes:
+  - Formal outputs must use predicted geometry at test time.
+  - Existing direct time-query runs are historical references only.
+  - The initial ResUNet-16 pilot used an incorrect 0.005 m width cap and is archived as an invalid configuration; it is excluded from every formal statistic.
+  - The corrected seed-40 A/B/D runs are convergence gates. Multi-seed A/B comparisons use the matched optimizer-update budget above rather than equal epoch counts.

@@ -1,0 +1,13 @@
+experiment_id: E20260718-02-five-seed-deployment-interface
+status: accepted
+dataset: runs/E20260624-04-p2p3-nop1-stable-time/field_nop1_c224
+split: test
+split_seed: 40
+num_cases: 71
+seeds: [40, 41, 42, 43, 44]
+geometry_condition: probability
+hard_support_thresholds: [0.50, 0.90]
+formal_threshold: 0.90
+gate:
+  mean_iou_min: 0.92
+  mean_active_mae_mm_max: 0.35

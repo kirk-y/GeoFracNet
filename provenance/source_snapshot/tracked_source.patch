@@ -1,0 +1,30 @@
+diff --git a/v4/scripts/train_width_model.py b/v4/scripts/train_width_model.py
+index 9f1d62e..c3940b4 100644
+--- a/v4/scripts/train_width_model.py
++++ b/v4/scripts/train_width_model.py
+@@ -488,6 +488,12 @@ def main() -> None:
+     parser.add_argument("--lambda-outside", type=float, default=0.1)
+     parser.add_argument("--lambda-smooth", type=float, default=0.02)
+     parser.add_argument("--hard-support", action="store_true", help="Force width output to zero outside the input final-geometry support.")
++    parser.add_argument(
++        "--geometry-input-mode",
++        choices=["full", "none"],
++        default="full",
++        help="Use all geometry channels or zero terminal mask/SDF/distance channels.",
++    )
+     parser.add_argument("--lambda-volume", type=float, default=0.0)
+     parser.add_argument("--lambda-wmean", type=float, default=0.0)
+     parser.add_argument("--lambda-scale-mean", type=float, default=0.0, help="Supervise shapescale scale head with GT per-cluster mean width.")
+@@ -557,9 +563,9 @@ def main() -> None:
+         keep = max(1, int(round(len(shuffled) * float(args.train_fraction))))
+         train_idx = np.sort(shuffled[:keep])
+     scaler = Standardizer().fit(arrays["x_vec"][train_idx].astype(np.float32))
+-    train_ds = WidthDataset(arrays, train_idx, scaler)
+-    val_ds = WidthDataset(arrays, val_idx, scaler)
+-    test_ds = WidthDataset(arrays, test_idx, scaler)
++    train_ds = WidthDataset(arrays, train_idx, scaler, args.geometry_input_mode)
++    val_ds = WidthDataset(arrays, val_idx, scaler, args.geometry_input_mode)
++    test_ds = WidthDataset(arrays, test_idx, scaler, args.geometry_input_mode)
+     train_loader = DataLoader(train_ds, batch_size=args.batch_size, shuffle=True)
+     val_loader = DataLoader(val_ds, batch_size=args.batch_size, shuffle=False)
+     test_loader = DataLoader(test_ds, batch_size=args.batch_size, shuffle=False)

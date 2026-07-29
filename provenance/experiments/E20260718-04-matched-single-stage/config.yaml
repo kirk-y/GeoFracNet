@@ -1,0 +1,14 @@
+experiment_id: E20260718-04-matched-single-stage
+status: accepted-with-infold-protocol-boundary
+dataset: runs/E20260624-04-p2p3-nop1-stable-time/width_gtgeo_nop1_c224
+geometry_input_mode: none
+architecture: fno_film
+base_channels: 34
+parameters: 2464340
+cascade_parameters: 2453363
+relative_parameter_gap: 0.0044743
+split_seed: 40
+model_seeds: [40, 41, 42, 43, 44]
+optimizer_step_budget: 18480
+epochs_at_batch8: 440
+parameter_tolerance_fraction: 0.05

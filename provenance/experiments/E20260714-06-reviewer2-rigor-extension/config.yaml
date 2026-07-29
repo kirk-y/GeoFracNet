@@ -1,0 +1,40 @@
+experiment_id: E20260714-06-reviewer2-rigor-extension
+status: accepted-with-caveat
+dataset:
+  id: C475/C224-fixed-Ta600-terminal
+  field: runs/E20260624-04-p2p3-nop1-stable-time/field_nop1_c224
+  width_gt_geometry: runs/E20260624-04-p2p3-nop1-stable-time/width_gtgeo_nop1_c224
+  direct_width: runs/E20260625-01-minimal-p2p3-module-ablation/width_direct_nop1_c224
+  cases: 475
+split:
+  seed: 40
+  train: 333
+  validation: 71
+  test: 71
+full_pipeline:
+  seeds: [40, 41, 42, 43, 44]
+  reused_completed_seeds: [40, 41, 42]
+  newly_trained_seeds: [43, 44]
+  random_initialization: true
+  checkpoint_reuse_within_new_seed: false
+  p2: {architecture: fno, conditioning: film, base_channels: 24, epochs: 120, batch_size: 4}
+  p3: {architecture: fno, conditioning: film, base_channels: 24, epochs: 200, batch_size: 8}
+  width_protocols: [direct, pred_only, pred40_gt60_mixed]
+mixed_ratio_sensitivity:
+  predicted_geometry_weights: [0.2, 0.4, 0.6]
+  gt_geometry_weights: [0.8, 0.6, 0.4]
+  model_seeds: [40, 41, 42]
+  fixed_predicted_geometry_source: E20260714-04 seed40 FracGeoNet
+  selection_and_reporting_split: validation
+  test_metrics_used_for_ratio_selection: false
+difficult_subdomains:
+  - Nclu equals 1, 2, 3, 4, or 5
+  - Q greater than or equal to the C475 60th percentile
+  - fk less than or equal to the C475 40th percentile
+  - joint high-Q and low-fk
+  - Nclu greater than or equal to 4
+  - joint high-Q, low-fk, and Nclu greater than or equal to 4
+uncertainty:
+  method: paired two-level bootstrap over seeds and cases
+  draws: 50000
+  confidence_level: 0.95

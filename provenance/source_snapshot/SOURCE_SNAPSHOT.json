@@ -1,0 +1,97 @@
+{
+  "schema_version": 1,
+  "release_version": "0.1.0-rc1",
+  "frozen_utc": "2026-07-29",
+  "canonical_workspace": "/root/workspace/hfse2e-model",
+  "git_base_commit": "ba95921979d804265afb0ddab1f706bf6a691f86",
+  "git_branch": "codex/docs-experiment-governance",
+  "historical_worktree_clean": false,
+  "authority": "The files listed below and their SHA-256 values define the release source; the Git base commit alone does not.",
+  "files": [
+    {
+      "path": "scripts/build_no_p1_field_dataset.py",
+      "bytes": 2395,
+      "sha256": "b7199dc410a89d6aff49f41bdb8ee1b10765af6965e2c998394d9037329c28e4"
+    },
+    {
+      "path": "scripts/build_width_dataset_from_field_model.py",
+      "bytes": 8263,
+      "sha256": "2e05dc326f9a0170ac8328c834b17a167ed0f2143348a5c2ede25bae99d0104f"
+    },
+    {
+      "path": "scripts/evaluate_geofracnet_time_query.py",
+      "bytes": 3408,
+      "sha256": "e66bc42159741daf32bb0252c807c24ac6506dfb3194383666651be83e73a4f0"
+    },
+    {
+      "path": "scripts/evaluate_terminal.py",
+      "bytes": 13343,
+      "sha256": "f312b08921ee55cc33d06a4f3b380219c9e917356424099cf6a728d4fc106807"
+    },
+    {
+      "path": "scripts/prepare_geofracnet_adaptation_sets.py",
+      "bytes": 4493,
+      "sha256": "b4c8e20a506a9a9d7d5416a727d89f80f635f1eb0db210cd75ea56843e1c846a"
+    },
+    {
+      "path": "scripts/run_smoke_training.py",
+      "bytes": 1522,
+      "sha256": "0bd2267087896be32bafbf61858664ae95424b7673001a74b5927f93c0b75ccd"
+    },
+    {
+      "path": "scripts/train_geofracnet_time_query.py",
+      "bytes": 26540,
+      "sha256": "d860e8e10e074db878bbff3281a65f32f264f7168aae216c7d265dd7df28d10e"
+    },
+    {
+      "path": "scripts/train_global_field_model.py",
+      "bytes": 17222,
+      "sha256": "396f01179c96c9206722fe07c7b53b487c959361f69005452bfe2cebafc76eaa"
+    },
+    {
+      "path": "scripts/train_width_model.py",
+      "bytes": 36648,
+      "sha256": "3146ff99155a2767e4f9e6fe1dad4cd26de4b8f952b4e68abaec1bcc7d4d9aab"
+    },
+    {
+      "path": "scripts/train_width_model_multigeom.py",
+      "bytes": 15256,
+      "sha256": "5b7fa5dacdc0efbfdf09f308dfa9a195784467a4f7a8ec62f410334b36f938a0"
+    },
+    {
+      "path": "scripts/verify_expected.py",
+      "bytes": 1866,
+      "sha256": "833b7b3da4e9c5ec36ee973acc80d538173cbcb6a505912154e65518f7cdd55f"
+    },
+    {
+      "path": "src/v4_field/__init__.py",
+      "bytes": 48,
+      "sha256": "ed86b926f361b018b9aaa6ddde116c6a1884b91f0817886ef62ed6c680ec9ec1"
+    },
+    {
+      "path": "src/v4_field/models.py",
+      "bytes": 22282,
+      "sha256": "882b7700312e97449d94c551307966268170f6dd4a2a6a36e3c1d4f9ab5b9222"
+    },
+    {
+      "path": "src/v4_physics/__init__.py",
+      "bytes": 253,
+      "sha256": "fd917637919ea61beaa381083083b6c1e79bd411620c5c8c322e4228a5402843"
+    },
+    {
+      "path": "src/v4_physics/losses.py",
+      "bytes": 2760,
+      "sha256": "13a1505eb12fc80702afe6d6796683159d8162cb1cfb4206549705194ae3d363"
+    },
+    {
+      "path": "src/v4_width/__init__.py",
+      "bytes": 73,
+      "sha256": "711e9de6301d43da422db1045a9b239143cda08b39bec1c9790af1ddc6a56a2e"
+    },
+    {
+      "path": "src/v4_width/models.py",
+      "bytes": 35396,
+      "sha256": "eeff6cd02d0455d7e41bceedaa145480efec429c83ce76014307214ebe713253"
+    }
+  ]
+}

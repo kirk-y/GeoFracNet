@@ -1,0 +1,84 @@
+{
+  "run_dir": "artifacts/checkpoints/time_query_all_times_seed40",
+  "dataset_dir": "artifacts/time_query_minimal_test",
+  "geometry_checkpoint": "artifacts/checkpoints/time_query_all_times_seed40/geometry/model.pt",
+  "width_checkpoint": "artifacts/checkpoints/time_query_all_times_seed40/width/model.pt",
+  "device": "cpu",
+  "batch_size": 8,
+  "time_encoding_scale_s": 1800.0,
+  "hard_threshold": 0.5,
+  "metrics": {
+    "all": {
+      "samples": 40,
+      "iou": 0.9585553169250488,
+      "dice": 0.9785754442214966,
+      "width_mae_active": 0.00022635763779557203,
+      "outside_width": 2.757088572252542e-07,
+      "volume_relative_error": 0.03381615579128265
+    },
+    "55.0": {
+      "samples": 5,
+      "iou": 0.9988608598709107,
+      "dice": 0.9994288086891174,
+      "width_mae_active": 0.0002120056234091471,
+      "outside_width": 0.0,
+      "volume_relative_error": 0.051602835580706594
+    },
+    "135.0": {
+      "samples": 5,
+      "iou": 0.9502737998962403,
+      "dice": 0.9744472026824951,
+      "width_mae_active": 0.00017757687589710122,
+      "outside_width": 6.425750689231791e-09,
+      "volume_relative_error": 0.033063359558582306
+    },
+    "215.0": {
+      "samples": 5,
+      "iou": 0.9639741897583007,
+      "dice": 0.9815933585166932,
+      "width_mae_active": 0.0001575031179965566,
+      "outside_width": 3.422825120651396e-08,
+      "volume_relative_error": 0.032853020913898946
+    },
+    "295.0": {
+      "samples": 5,
+      "iou": 0.9649483680725097,
+      "dice": 0.9820719361305237,
+      "width_mae_active": 0.0001651920908581734,
+      "outside_width": 6.43172936179326e-08,
+      "volume_relative_error": 0.031847770139575
+    },
+    "375.0": {
+      "samples": 5,
+      "iou": 0.9553983807563782,
+      "dice": 0.9769627809524536,
+      "width_mae_active": 0.00019775578693936806,
+      "outside_width": 1.6354181425413118e-07,
+      "volume_relative_error": 0.03075256306619849
+    },
+    "455.0": {
+      "samples": 5,
+      "iou": 0.9483606457710266,
+      "dice": 0.9731746196746827,
+      "width_mae_active": 0.000237938543219021,
+      "outside_width": 4.794010615114531e-07,
+      "volume_relative_error": 0.03633486926555633
+    },
+    "535.0": {
+      "samples": 5,
+      "iou": 0.9452795028686524,
+      "dice": 0.9715146422386169,
+      "width_mae_active": 0.00025736176192143345,
+      "outside_width": 6.823954623541795e-07,
+      "volume_relative_error": 0.02978444518521428
+    },
+    "595.0": {
+      "samples": 5,
+      "iou": 0.9413467526435852,
+      "dice": 0.9694101095199585,
+      "width_mae_active": 0.00028235354935698346,
+      "outside_width": 7.753612184387748e-07,
+      "volume_relative_error": 0.024290387472137808
+    }
+  }
+}

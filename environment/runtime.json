@@ -1,0 +1,21 @@
+{
+  "schema_version": 1,
+  "verified_utc": "2026-07-29",
+  "release_version": "0.1.0-rc1",
+  "platform": "Linux-4.18.0-553.50.1.el8_10.x86_64-x86_64-with-glibc2.39",
+  "kernel": "4.18.0-553.50.1.el8_10.x86_64",
+  "machine": "x86_64",
+  "python": "3.12.3 (main, Mar 23 2026, 19:04:32) [GCC 13.3.0]",
+  "glibc": [
+    "glibc",
+    "2.39"
+  ],
+  "torch": "2.11.0+cu128",
+  "numpy": "2.4.3",
+  "scipy": "1.17.1",
+  "cuda_runtime": "12.8",
+  "cudnn": 91900,
+  "cuda_available": true,
+  "gpu": "NVIDIA GeForce RTX 3090",
+  "nvidia_driver": "570.133.20"
+}

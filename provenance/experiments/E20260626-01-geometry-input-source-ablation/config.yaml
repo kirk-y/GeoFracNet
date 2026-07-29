@@ -1,0 +1,11 @@
+experiment_id: E20260626-01-geometry-input-source-ablation
+source_dataset: runs/E20260624-04-p2p3-nop1-stable-time/field_nop1_c224
+split_seed: 40
+model: GlobalFNOFiLM
+conditioning: film
+base_channels: 24
+epochs: 80
+batch_size: 4
+variants: [full, no_vector, vector_only, init_mask_only, no_coords, no_sdf, label_shuffle_train]
+simple_baselines:
+  dilation_iterations: [0, 2, 4, 8, 12, 16, 24, 32, 48, 64, 80, 96, 112]

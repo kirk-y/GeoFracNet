@@ -1,0 +1,18 @@
+experiment_id: E20260720-02-geofracnet-ta1200-sample-efficiency
+status: proposed
+base_experiment: E20260720-01-geofracnet-time-query-paired
+adaptation_sizes: [10, 25, 50, 100, all]
+primary_small_data_size: 25
+replay_dataset: D600_process
+test_geometry_source: predicted_only
+pending: cascade_adaptation_loader_and_confirmation_manifest
+model:
+  base_checkpoint: runs/E20260720-01-geofracnet-time-query-paired/D_seed40
+  backbone: fno
+  channels: 24
+  width_scale_m: 0.05
+training:
+  geometry_optimizer_updates: 3000
+  width_optimizer_updates: 3000
+  learning_rate: 0.0001
+  early_stopping: disabled_for_budget_match

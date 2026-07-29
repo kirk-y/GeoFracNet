@@ -1,0 +1,45 @@
+experiment_id: E20260713-01-hard-support-geometry-ablation
+status: completed-accepted
+dataset:
+  predicted_geometry: runs/E20260624-04-p2p3-nop1-stable-time/width_predgeo_nop1_p2_s40_e120_c224
+  gt_geometry: runs/E20260624-04-p2p3-nop1-stable-time/width_gtgeo_nop1_c224
+  case_count: 475
+  split_seed: 40
+  fractions: {train: 0.70, val: 0.15, test: 0.15}
+model:
+  architecture: fno
+  conditioning: film
+  base_channels: 24
+  init_checkpoint: runs/E20260620-02-c475-stable-backbone/mix_pred40_gt60_s40_e100/model.pt
+training:
+  epochs: 120
+  batch_size: 8
+  seed: 40
+  source_weights: {predicted: 0.4, ground_truth: 0.6}
+  lambda_profile: 0.1
+  lambda_geom_bins_full_geometry_only: 0.1
+  lambda_outside: 0.1
+  lambda_smooth: 0.02
+variants:
+  direct_w:
+    source: existing E20260625-01 seed-40 result
+    terminal_geometry_input: none
+    hard_support: false
+  geometry_no_hard:
+    terminal_geometry_input: mask+sdf+boundary_distance
+    hard_support: false
+  mask_hard_only:
+    terminal_geometry_input: none
+    hard_support: true
+    support_mask_visibility: postprocessing_only
+  pred_only_full:
+    source: existing E20260625-01 seed-40 result
+    terminal_geometry_input: predicted mask+sdf+boundary_distance
+    hard_support: true
+  mixed_full:
+    source: existing E20260624-04 seed-40 result
+    terminal_geometry_input: predicted/gt mask+sdf+boundary_distance
+    hard_support: true
+gate:
+  extend_seeds: [41, 42, 43, 44]
+  criterion: extend when a new core contrast changes active MAE by at least 0.01 mm or changes the scientific conclusion

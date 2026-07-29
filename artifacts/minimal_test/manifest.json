@@ -1,0 +1,78 @@
+{
+  "schema_version": 1,
+  "created_utc": "2026-07-29",
+  "purpose": "Five held-out cases for frozen terminal GeoFracNet inference verification only.",
+  "source_dataset": "runs/E20260624-04-p2p3-nop1-stable-time/field_nop1_c224/dataset.npz",
+  "source_dataset_experiment": "E20260624-04-p2p3-nop1-stable-time",
+  "original_split_seed": 40,
+  "case_ids": [
+    "C0047_n1_core",
+    "C0360_n2_strong_interaction",
+    "C0513_n3_core",
+    "C0693_n4_core",
+    "C0963_n5_strong_interaction"
+  ],
+  "arrays": {
+    "x_field": {
+      "shape": [
+        5,
+        32,
+        224,
+        224
+      ],
+      "dtype": "float32"
+    },
+    "x_vec": {
+      "shape": [
+        5,
+        19
+      ],
+      "dtype": "float32"
+    },
+    "y_mask": {
+      "shape": [
+        5,
+        5,
+        224,
+        224
+      ],
+      "dtype": "float32"
+    },
+    "y_sdf": {
+      "shape": [
+        5,
+        5,
+        224,
+        224
+      ],
+      "dtype": "float32"
+    },
+    "y_width": {
+      "shape": [
+        5,
+        5,
+        224,
+        224
+      ],
+      "dtype": "float32"
+    },
+    "case_id": {
+      "shape": [
+        5
+      ],
+      "dtype": "<U27"
+    },
+    "sim_id": {
+      "shape": [
+        5
+      ],
+      "dtype": "<U77"
+    },
+    "vector_names": {
+      "shape": [
+        19
+      ],
+      "dtype": "<U18"
+    }
+  }
+}

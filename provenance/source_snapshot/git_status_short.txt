@@ -1,0 +1,52 @@
+ M DDM-FVM/HydraulicFracuringSimulation/main.cpp
+ M DDM-FVM/HydraulicFracuringSimulation/parallelModule/cuCoupled.cu
+ M docs/EXPERIMENT_REGISTRY.md
+ M paper_templets/elsarticle/manuscript.tex
+ M paper_templets/elsarticle/manuscript_zh.tex
+ M paper_templets/elsarticle/research/paper_numeric_consistency_audit_2026-07-13.json
+ M paper_templets/elsarticle/research/paper_result_provenance_2026-07-11_zh.md
+ M paper_templets/elsarticle/supplementary_zh.tex
+ M "paper_templets/figures/GeoFracNet training protocol.vsdx"
+ M paper_templets/figures/modelStructure.vsdx
+ M v4/scripts/train_width_model.py
+?? configs/data/ddmfvm_ta600_hardcase_vv_20260718.json
+?? configs/data/ddmfvm_ta600_hardcase_vv_smoke_20260718.json
+?? configs/data/ddmfvm_ta600_hardcase_vv_sources_20260718.json
+?? configs/data/time_extrapolation_ta1800_confirmation_30_cases.json
+?? configs/data/time_extrapolation_ta1800_confirmation_reserve_10_cases.json
+?? data/manifests/time_extrapolation_ta1800_confirmation_selection_audit.json
+?? docs/E20260718-00-submission-critical-experiment-plan/
+?? docs/experiments/E20260718-01-equal-budget-oof/
+?? docs/experiments/E20260718-02-five-seed-deployment-interface/
+?? docs/experiments/E20260718-03-ta600-hardcase-vv/
+?? docs/experiments/E20260718-04-matched-single-stage/
+?? docs/experiments/E20260718-05-unit-chain-audit/
+?? docs/experiments/E20260720-01-geofracnet-time-query-paired/
+?? docs/experiments/E20260720-02-geofracnet-ta1200-sample-efficiency/
+?? docs/experiments/E20260720-03-geofracnet-ta1800-frozen-extrapolation/
+?? open_source/
+?? paper_templets/elsarticle/research/experiment_logic_audit_2026-07-19_zh.md
+?? paper_templets/elsarticle/research/figures/3d_visualization_samples/
+?? paper_templets/elsarticle/research/fracture_field_3d_visualization_research_2026-07-18_zh.md
+?? paper_templets/elsarticle/research/geofracnet_time_query_experiment_plan_2026-07-20_zh.md
+?? paper_templets/elsarticle/research/manuscript_en_translation_queries_2026-07-20.md
+?? paper_templets/elsarticle/research/manuscript_en_translation_queries_2026-07-20_zh.md
+?? paper_templets/elsarticle/research/manuscript_zh_before_polish_2026-07-19.tex
+?? paper_templets/elsarticle/research/manuscript_zh_paragraph_revision_log_2026-07-19.md
+?? paper_templets/elsarticle/research/manuscript_zh_storyline_audit_2026-07-20.md
+?? paper_templets/elsarticle/research/paper_experiment_evidence_inventory_2026-07-29_zh.md
+?? paper_templets/figures/FracGeometryNet.vsdx
+?? scripts/data/build_ta1800_confirmation_config.py
+?? scripts/experiments/submission_evidence/
+?? v4/scripts/audit_equal_budget_oof_membership.py
+?? v4/scripts/audit_injection_rate_unit_chain.py
+?? v4/scripts/calibrate_matched_single_stage.py
+?? v4/scripts/evaluate_geofracnet_time_query.py
+?? v4/scripts/prepare_equal_budget_infold_splits.py
+?? v4/scripts/prepare_geofracnet_adaptation_sets.py
+?? v4/scripts/summarize_equal_budget_oof.py
+?? v4/scripts/summarize_matched_single_stage.py
+?? v4/scripts/summarize_online_interface_seeds.py
+?? v4/scripts/train_geofracnet_time_query.py
+?? v4/scripts/validate_solver_residual_log.py
+?? v4/scripts/visualize_fracture_field_3d.py

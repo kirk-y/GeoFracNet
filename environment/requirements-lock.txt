@@ -1,0 +1,5 @@
+# Exact direct dependencies used for the verified server run.
+# The CUDA build was installed from the PyTorch wheel index.
+numpy==2.4.3
+scipy==1.17.1
+torch==2.11.0

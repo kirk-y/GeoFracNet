@@ -1,0 +1,24 @@
+experiment_id: E20260718-01-equal-budget-oof
+status: accepted-with-stacking-caveat
+split_seed: 40
+model_seeds: [40, 41, 42, 43, 44]
+folds: 5
+p2:
+  source_experiment: E20260712-12-oof-geometry-width
+  architecture: fno_film
+  base_channels: 24
+  epochs: 120
+  training_fraction_per_fold: 0.8
+  matched_control: deterministic cluster-stratified replacement with exact per-fold case count
+p3:
+  variants: [pred_only, mixed_pred40_gt60]
+  interfaces: [oof, matched_infold]
+  architecture: fno_film
+  base_channels: 24
+  epochs: 120
+  batch_size: 8
+  shared_initialization: runs/E20260620-02-c475-stable-backbone/mix_pred40_gt60_s40_e100/model.pt
+gate:
+  unique_train_cases: 333
+  membership_violations: 0
+  required_runs: 20

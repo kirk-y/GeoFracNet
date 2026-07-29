@@ -1,0 +1,12 @@
+{
+  "status": "passed",
+  "required_artifacts": [
+    "geometry/model.pt",
+    "width/model.pt",
+    "protocol.json",
+    "metrics.json"
+  ],
+  "geometry_checkpoint_bytes": 302775,
+  "width_checkpoint_bytes": 306187,
+  "acceptance": "training completed, checkpoints reloadable, and metrics finite; accuracy is not a release claim"
+}
